@@ -119,8 +119,6 @@ npm run build            # Production build
 npm run format:check     # Prettier validation
 ```
 
-To regenerate the README images, install Google Chrome and run `npm run docs:screenshots`. The capture script starts Vite and supplies fictional API responses; it does not use the configured database.
-
 ## Privacy and deployment notes
 
 - Visitor IPs are HMAC-SHA256 hashed for unique-visitor estimates; raw IPs are not retained.
